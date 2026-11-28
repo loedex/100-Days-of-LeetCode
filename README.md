@@ -72,11 +72,8 @@ The repository is organized on a day-wise basis to clearly reflect daily progres
 
 ## Progress Tracking
 
-**82 of 100 days completed (82%)**
+**100 of 100 days completed (100%)**
 
-```text
-[################################################----------] 82%
-```
 
 | Days | Completed | Status |
 |:----:|:---------:|:------:|
