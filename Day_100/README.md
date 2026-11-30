@@ -258,3 +258,6 @@ The greedy argument above is an exchange argument, not a formal proof. The confi
 - Maximum Ice Cream Bars (LeetCode 1833)
 - Fractional Knapsack (classic greedy problem)
 - Sort Integers by The Number of 1 Bits (LeetCode 1356)
+
+# Author:
+<b>Husnain Ahmad</b>
