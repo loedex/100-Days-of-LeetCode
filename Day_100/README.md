@@ -1,6 +1,6 @@
 <div align="center">
 
-# Day XX: Maximum Number of Items From Sale II
+# Day 100: Maximum Number of Items From Sale II
 
 ![Platform](https://img.shields.io/badge/Platform-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
 ![Problem](https://img.shields.io/badge/Problem-3947-blue?style=for-the-badge)
